@@ -1,0 +1,2 @@
+# Pubblicità e transazioni: elimina la conversazione solo se non arriva niente da più di 60 giorni.
+# Un mittente per riga, scritto come lo mostra "elenco" o come nell archivio.

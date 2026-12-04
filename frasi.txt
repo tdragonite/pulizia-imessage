@@ -1,0 +1,2 @@
+# Espressioni regolari in più, una per riga (si aggiungono a quelle di pulisci.py)
+# pratica n\. ?\d+(/\d+)+.{0,200}definizione bonaria
